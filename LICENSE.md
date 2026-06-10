@@ -1,4 +1,4 @@
-# 
+# Elite Augment Code scripts. Com sistema de plugins e grafos de conhecimento — otimizado para máximo desempenho e eficiência.
 
 
 
